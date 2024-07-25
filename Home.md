@@ -13,5 +13,10 @@ Welcome to the jwt_authservice wiki!
 
 ![image](https://github.com/user-attachments/assets/64fe8846-bb3f-48d2-9e59-fb397e4dd275)
 
+**# Add OR Update profile picture**
+
+![image](https://github.com/user-attachments/assets/215840b1-0573-498f-b90f-8a0d601c417d)
+
+
 
 
